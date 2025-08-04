@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elevate Labs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Elevate Labs Logo" class="logo" />
+
+    <!-- Hamburger icon -->
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+    <nav id="navbar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Elevate Labs</h1>
+      <p>Innovate. Analyze. Elevate your digital journey with us.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Our Business</h3>
+        <p>Providing quality services to help your business grow and succeed.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>123 Main Street, City Name, Country</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Email: contact@yourbusiness.com</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank"><img src="facebook (2).png" alt="" /></a>
+          <a href="https://twitter.com" target="_blank"><img src="twitter.png" alt="" /></a>
+          <a href="https://instagram.com" target="_blank"><img src="instagram (2).png" alt="" /></a>
+          <a href="https://linkedin.com" target="_blank"><img src="linkedin (2).png" alt="" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2025 Your Business Name. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- JS for menu toggle -->
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const navbar = document.getElementById("navbar");
+
+    toggle.addEventListener("click", () => {
+      navbar.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
